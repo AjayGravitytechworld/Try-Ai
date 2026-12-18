@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>JUNGLE — Studio Yann Do</title>
+  <meta name="description" content="JUNGLE · Studio Yann Do — independent graphic design and art direction studio in Neuchâtel, Switzerland. Small on purpose, no marketing bullshit.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20512%20512%22%3E%3Cstyle%3E.b%7Bfill%3A%23FF78BC%7D.f%7Bfill%3A%232E2E36%7D%40media%20%28prefers-color-scheme%3Adark%29%7B.b%7Bfill%3A%232FD08F%7D.f%7Bfill%3A%23121116%7D%7D%3C/style%3E%3Crect%20class%3D%22b%22%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22112%22/%3E%3Cg%20class%3D%22f%22%3E%3Crect%20x%3D%22186.7%22%20y%3D%22262.3%22%20width%3D%22138.5%22%20height%3D%2241.0%22%20rx%3D%2220.5%22/%3E%3Ccircle%20cx%3D%22140.0%22%20cy%3D%22237.4%22%20r%3D%2228.9%22/%3E%3Ccircle%20cx%3D%22372.0%22%20cy%3D%22237.4%22%20r%3D%2228.9%22/%3E%3C/g%3E%3C/svg%3E">
+  <meta name="theme-color" content="#F5F3EE" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121116" media="(prefers-color-scheme: dark)">
+  <link rel="preload" href="fonts/OriginalSans-Three-Web.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/StyreneB-Regular-Web.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- intro / chargement -->
+<div class="intro" id="intro" role="status" aria-label="Loading — Studio Yann Do">
+  <div class="istack">
+    <div class="iword" id="iword" aria-hidden="true"><div class="irow" id="irow0"></div><div class="irow" id="irow1"></div><div class="irow" id="irow2"></div></div>
+    <div class="ibelt" id="ibelt"><span class="dots" id="idots"></span></div>
+  </div>
+</div>
+
+<main class="stage" id="stage" aria-label="JUNGLE">
+  <div class="rail m" id="rail"></div>
+  <div class="belt m" id="beltTop"><span class="track"></span><span class="dots"></span><span class="axle"><b></b></span></div>
+  <div class="belt m" id="beltBot"><span class="track"></span><span class="dots"></span><span class="axle"><b></b></span></div>
+  <div class="gate m" id="gate"></div>
+  <svg class="laser m" id="laser" aria-hidden="true"><path id="beam"/><rect class="emit" id="emitL" width="4" height="10" rx="1"/><rect class="emit" id="emitR" width="4" height="10" rx="1"/></svg>
+  <figure class="cap m" id="cap" aria-hidden="true"></figure>
+  <div class="chute m" id="chute" aria-label="Projects — tap to drop the next one">
+    <span class="sat" id="sat"></span>
+    <div class="cq" id="cq"></div>
+    <div class="cbelt" id="cbelt"><span class="track"></span><span class="dots"></span><span class="axle"><b></b></span></div>
+    <div class="claser" id="claser"></div>
+    <div class="hatch l" id="hatchL"><i></i></div><div class="hatch r" id="hatchR"><i></i></div>
+    <div class="ccap" id="ccap" aria-live="polite"></div>
+    <span class="pb lite up chint off" id="chint">Tap to drop</span>
+  </div>
+  <div class="infov" id="infov" aria-label="Information"></div>
+  <div class="veil top" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="veil bot" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+</main>
+
+<!-- téléphone à l'horizontale -->
+<div class="rot" id="rot" role="alert">
+  <svg viewBox="0 0 100 100" aria-hidden="true">
+    <path class="ar" d="M76 2 A42 42 0 0 1 100 28" fill="none" stroke="var(--hot)" stroke-width="2" stroke-linecap="round"/><path class="ar" d="M94 25 L100 29 L104 22" fill="none" stroke="var(--hot)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g class="ph"><rect x="31" y="12" width="38" height="76" rx="7" fill="none" stroke="var(--ink)" stroke-width="2"/><line x1="44" y1="17" x2="56" y2="17" stroke="var(--ink)" stroke-width="2" stroke-linecap="round"/><rect x="36" y="74" width="28" height="4" rx="2" fill="none" stroke="var(--ink)" stroke-width="1.2"/><rect class="sq" x="42" y="56" width="16" height="17" fill="var(--hot)"/></g>
+  </svg>
+  <div class="rtx"><p class="rt">Wrong way up.</p>
+  <p class="rb">On a phone, the machine only runs upright. Turn it back to portrait and the images start falling again.</p></div>
+</div>
+
+<!-- menu principal (desktop) -->
+<nav class="pnav" id="pnav" aria-label="Main">
+  <button type="button" class="pb tog" id="tog" aria-expanded="false" aria-label="More">+</button>
+  <button type="button" class="pb nav up" data-mode="work" aria-pressed="true">Work</button>
+  <button type="button" class="pb nav up" data-mode="info" aria-pressed="false">Info</button>
+  <span class="pmore" id="pmore">
+    <span class="pb stat up" style="--d:0"><span class="ctime">--:--</span><span class="ostat"><i></i><span class="otxt">—</span></span></span>
+    <a class="pb up callbtn" style="--d:1;text-decoration:none" href="tel:+41787254405">Call</a>
+    <a class="pb up mailbtn" style="--d:2;text-decoration:none" href="mailto:info@yanndo.com">Mail</a>
+    <button type="button" class="pb up snd" style="--d:3" aria-pressed="false">Sound on</button>
+    <button type="button" class="pb up thm" style="--d:4">Night</button>
+  </span>
+</nav>
+<!-- sous-menu (desktop) : filtres en Work, sommaire en Info -->
+<span class="link" id="link"></span>
+<div class="sub" id="sub" role="group" aria-label="Filter projects"></div>
+
+<!-- mobile : barre en bas + panneau -->
+<div class="sheet" id="sheet" aria-hidden="true">
+  <div class="row" id="sheetSub"></div>
+  <div class="row"><a class="pb lite up mailbtn" href="mailto:info@yanndo.com" style="text-decoration:none">Mail</a><a class="pb lite up callbtn" href="tel:+41787254405" style="text-decoration:none">Call</a></div>
+  <div class="row"><button type="button" class="pb lite up snd">Sound on</button><button type="button" class="pb lite up thm">Night</button><button type="button" class="pb lite up capt" aria-pressed="true">Captions on</button></div>
+</div>
+<nav class="tabbar" id="tabbar" aria-label="Main">
+  <button type="button" class="pb up" data-go="work" aria-current="true">Work</button>
+  <button type="button" class="pb up" data-go="info" aria-current="false">Info</button>
+  <button type="button" class="pb tog" id="mtog" aria-expanded="false" aria-label="More">+</button>
+</nav>
+
+<script src="app.js"></script>
+</body>
+</html>

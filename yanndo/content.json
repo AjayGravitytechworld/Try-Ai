@@ -1,0 +1,564 @@
+{
+  "_readme": "Ordre des projets = ordre du tapis. Images et vidéos dans /work. 'caption' = légende Fig. au survol (courte et sèche) ; 'year' optionnel. Rubriques : couleur de la pastille violet, green, pink, ink ou grey (ou un #hex). Une rubrique sans projet reste visible dans le menu mais ne filtre rien. *mot* = italique dans les textes Info. 'about' = rubrique Studio (1er paragraphe en grand) ; 'info.process', 'info.team', 'info.contact' = les autres rubriques. 'hours' = jours ouverts (1 = lundi … 7 = dimanche) et plages horaires, heure suisse, ex. [['08:00','12:00'],['13:00','18:00']] : affiche Open / Closed. 'contact.whatsapp' = numéro WhatsApp sans espaces ni + ; 'contact.telegram' / 'contact.instagram' = nom d'utilisateur (avec ou sans @) ; 'contact.linkedin' = adresse complète de la page. 'info.clients' = liste des clients (name, url optionnel, 'sort' optionnel pour ranger sous une autre lettre, ex. MoMA sous M), triée automatiquement A–Z ; 'info.clientsLead' = la phrase en grand au-dessus. Les Capabilities de la rubrique Studio reprennent les 'categories' : un clic ouvre Work filtré. Avatars de l'équipe : dossier team/ avec <prénom>.svg en minuscules (yann.svg, clara.svg…), ou le champ 'avatar' d'un membre ; formes de contour en classe cls-1, remplissage en cls-2. Mobile : 'imageMobile' et/ou 'videoMobile' (format portrait, ex. 9:16) remplacent 'image'/'video' sur téléphone ; sans eux, la version desktop est recadrée plein écran. 'ratio' = largeur/hauteur de l'image ou de la vidéo (ex. 0.75 pour 3:4) : s'il est indiqué, le site n'attend pas le téléchargement complet du fichier pour démarrer — à garder pour chaque projet. 'version' = numéro de version du site, imprimé en bas du ticket (« Machine 1.0 ») : à monter quand tu ajoutes une fonctionnalité (1.1, 1.2…) ou une refonte (2.0).",
+  "version": "1.4",
+  "about": [
+    "We are an independent design studio in Neuchâtel, working across graphic design, art direction and digital design.",
+    "We work with clients both emerging and established — cultural institutions, public bodies, companies and individuals — on visual identities and communication across print, screen and moving image.",
+    "At its core, JUNGLE is a small, hands-on studio, backed by a network of trusted collaborators. This flexible structure lets us bring the right skills to each project, while maintaining a consistent creative direction and a direct, personal relationship with the people we work with."
+  ],
+  "info": {
+    "process": {
+      "lead": "Small on purpose. No account managers, no jargon — you talk to the people who do the work.",
+      "steps": [
+        {
+          "title": "Meet",
+          "text": "We start by meeting you, ideally around a table. Who you are and what is really at stake matter more than any brief."
+        },
+        {
+          "title": "Listen",
+          "text": "We ask questions, listen, and talk it through. The right idea usually comes out of a real conversation, not a pitch."
+        },
+        {
+          "title": "Cut the noise",
+          "text": "No marketing bullshit, no buzzwords. We look for the answer that makes sense, then strip away whatever does not serve it."
+        },
+        {
+          "title": "Make",
+          "text": "The people you met are the people who design and build it — from the first sketch to the finished piece, and beyond."
+        }
+      ]
+    },
+    "team": [
+      {
+        "name": "Yann D.",
+        "role": "Art Direction & Graphic Design",
+        "bio": "Founder of JUNGLE. Project direction, identity design and overall creative direction across all visual applications.",
+        "group": "studio"
+      },
+      {
+        "name": "Clara I.",
+        "role": "Graphic Design",
+        "bio": "Design and development of visual identities, graphic systems and communication across print and digital formats.",
+        "group": "studio"
+      },
+      {
+        "name": "Pierre N.",
+        "role": "Technical Direction & Web Development",
+        "bio": "Technical design and development of bespoke websites and digital experiences.",
+        "group": "studio"
+      },
+      {
+        "name": "Bastien B.",
+        "role": "3D, Motion & Industrial Design",
+        "bio": "3D, motion and industrial design — from animated identity applications to physical objects.",
+        "group": "studio"
+      }
+    ],
+    "contact": {
+      "project": "Got something in mind? Write us a few lines — no brief needed yet. We answer every message, and the next step is usually a coffee.",
+      "internship": "Now and then we open a place in the studio. Send a short portfolio and tell us who you are. We read everything, and reply when we can."
+    },
+    "clients": [
+      {
+        "name": "Audemars Piguet"
+      },
+      {
+        "name": "Bvlgari"
+      },
+      {
+        "name": "Cartier"
+      },
+      {
+        "name": "Hermès"
+      },
+      {
+        "name": "Michaud"
+      },
+      {
+        "name": "Migros"
+      },
+      {
+        "name": "Omega"
+      },
+      {
+        "name": "Panerai"
+      },
+      {
+        "name": "Richemont"
+      },
+      {
+        "name": "Swatch"
+      },
+      {
+        "name": "Castel Camerata"
+      },
+      {
+        "name": "Festi’neuch"
+      },
+      {
+        "name": "Laténium"
+      },
+      {
+        "name": "Muséum"
+      },
+      {
+        "name": "Musée Jenisch"
+      },
+      {
+        "name": "Musée Rath"
+      },
+      {
+        "name": "MRVT"
+      },
+      {
+        "name": "Palais de Tokyo"
+      },
+      {
+        "name": "Tate Modern"
+      },
+      {
+        "name": "Théâtre du Passage"
+      },
+      {
+        "name": "Ville de Neuchâtel"
+      },
+      {
+        "name": "Jacot"
+      },
+      {
+        "name": "Du Rhône"
+      },
+      {
+        "name": "Brändli"
+      },
+      {
+        "name": "Université de Neuchâtel"
+      },
+      {
+        "name": "HE-Arc"
+      },
+      {
+        "name": "La Distillerie"
+      },
+      {
+        "name": "TAG Heuer"
+      },
+      {
+        "name": "Encor"
+      },
+      {
+        "name": "Haute Chocolaterie"
+      },
+      {
+        "name": "Editions du Griffon"
+      },
+      {
+        "name": "Largeur"
+      },
+      {
+        "name": "CERN"
+      },
+      {
+        "name": "Das Playground"
+      },
+      {
+        "name": "IDOS"
+      }
+    ],
+    "clientsLead": "Some of the people we have made things with, from A to Z."
+  },
+  "hours": {
+    "days": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "hours": [
+      [
+        "08:00",
+        "12:00"
+      ],
+      [
+        "13:00",
+        "18:00"
+      ]
+    ]
+  },
+  "contact": {
+    "name": "Studio Yann Do",
+    "email": "info@yanndo.com",
+    "phone": "+41 78 725 44 05",
+    "street": "Falaises 14",
+    "city": "2000 Neuchâtel",
+    "whatsapp": "41787254405",
+    "telegram": "yann_do",
+    "instagram": "yann_do",
+    "linkedin": "https://www.linkedin.com/company/51674984/"
+  },
+  "categories": {
+    "artdirection": {
+      "label": "Art Direction",
+      "color": "ink"
+    },
+    "branding": {
+      "label": "Branding",
+      "color": "pink"
+    },
+    "webdesign": {
+      "label": "Web Design",
+      "color": "violet"
+    },
+    "uiux": {
+      "label": "UI / UX",
+      "color": "violet"
+    },
+    "development": {
+      "label": "Development",
+      "color": "violet"
+    },
+    "editorial": {
+      "label": "Editorial",
+      "color": "green"
+    },
+    "poster": {
+      "label": "Poster",
+      "color": "pink"
+    },
+    "packaging": {
+      "label": "Packaging",
+      "color": "green"
+    },
+    "exhibition": {
+      "label": "Exhibition",
+      "color": "ink"
+    },
+    "signage": {
+      "label": "Signage",
+      "color": "grey"
+    },
+    "motion": {
+      "label": "Motion",
+      "color": "green"
+    }
+  },
+  "projects": [
+    {
+      "id": "plateosaure",
+      "title": "Platéosaure",
+      "cats": [
+        "poster"
+      ],
+      "image": "work/Poster-Plateosaure-Museum.webp",
+      "caption": "Poster for the Muséum.",
+      "ratio": 0.7741
+    },
+    {
+      "id": "du-rhone",
+      "title": "Du Rhône",
+      "cats": [
+        "webdesign",
+        "development"
+      ],
+      "video": "work/Web-Website_and_eshop-Durhone.mp4",
+      "caption": "Website and e-shop.",
+      "ratio": 1.4083
+    },
+    {
+      "id": "chanel-michaud",
+      "title": "Chanel",
+      "cats": [
+        "editorial"
+      ],
+      "image": "work/Editorial-Chanel-Michaud.webp",
+      "caption": "Editorial design for Michaud.",
+      "ratio": 0.8002
+    },
+    {
+      "id": "theatre-du-passage",
+      "title": "Théâtre du Passage",
+      "cats": [
+        "branding"
+      ],
+      "image": "work/Branding-Theatre_du_Passage.webp",
+      "caption": "Visual identity for the Théâtre du Passage.",
+      "ratio": 0.8001
+    },
+    {
+      "id": "leon-perrin",
+      "title": "Léon Perrin",
+      "cats": [
+        "editorial"
+      ],
+      "image": "work/Editorial-Leon_Perrin-Editions_Attinger.jpg",
+      "caption": "Book design for Editions Attinger.",
+      "ratio": 1.7781
+    },
+    {
+      "id": "smiling-bee",
+      "title": "Smiling Bee",
+      "cats": [
+        "artdirection"
+      ],
+      "image": "work/AD-Smiling_Bee-Microcity.png",
+      "caption": "Art direction for Microcity.",
+      "ratio": 0.75
+    },
+    {
+      "id": "ars-longa",
+      "title": "Ars longa, vita brevis",
+      "cats": [
+        "motion"
+      ],
+      "video": "work/Motion-Ars_longa_vita_brevis.mp4",
+      "caption": "Motion design.",
+      "ratio": 0.7
+    },
+    {
+      "id": "carac-rose",
+      "title": "Carac Rose",
+      "cats": [
+        "packaging"
+      ],
+      "image": "work/Packaging-Carac_Rose-Siroscope.webp",
+      "caption": "Packaging for Siroscope.",
+      "ratio": 0.7467
+    },
+    {
+      "id": "europe-et-la-paix",
+      "title": "L’Europe et la paix",
+      "cats": [
+        "poster"
+      ],
+      "image": "work/Poster_L__Europe_et_la_paix-Ville_de_Neuchatel.webp",
+      "caption": "Poster for the Ville de Neuchâtel.",
+      "ratio": 0.7771
+    },
+    {
+      "id": "voici-un-dessin-suisse",
+      "title": "Voici un dessin suisse",
+      "cats": [
+        "editorial"
+      ],
+      "image": "work/Editorial-Voici_un_dessin_suisse-JRP_Ringier.webp",
+      "caption": "Book design for JRP Ringier.",
+      "ratio": 0.8
+    },
+    {
+      "id": "kader-attia",
+      "title": "Kader Attia",
+      "cats": [
+        "editorial"
+      ],
+      "image": "work/Editorial-Kader_Attia-JRP_Ringier.png",
+      "caption": "Book design for JRP Ringier.",
+      "ratio": 0.75
+    },
+    {
+      "id": "chateau-de-cartes",
+      "title": "Château de cartes",
+      "cats": [
+        "artdirection"
+      ],
+      "image": "work/AD-Chateau_de_cartes.webp",
+      "caption": "Photographic art direction.",
+      "ratio": 0.7467
+    },
+    {
+      "id": "maladiere",
+      "title": "La Maladière",
+      "cats": [
+        "editorial"
+      ],
+      "image": "work/Editorial-Maladiere.webp",
+      "caption": "Book design for Editions Attinger.",
+      "ratio": 0.8
+    },
+    {
+      "id": "rambling-wheels",
+      "title": "The Rambling Wheels",
+      "cats": [
+        "packaging"
+      ],
+      "image": "work/Packaging-Vinyle-The_Rambling_Wheels.webp",
+      "caption": "Vinyl record sleeve.",
+      "ratio": 0.7467
+    },
+    {
+      "id": "sentier-du-temps",
+      "title": "Sentier du Temps",
+      "cats": [
+        "signage"
+      ],
+      "image": "work/Signage-Sentier_de_Temps-Ville_de_Neuchatel.webp",
+      "caption": "Signage for the Ville de Neuchâtel.",
+      "ratio": 0.7524
+    },
+    {
+      "id": "mindyo",
+      "title": "MindYo",
+      "cats": [
+        "uiux"
+      ],
+      "image": "work/UI_UX-MindYo.webp",
+      "caption": "UI and UX design.",
+      "ratio": 0.7998
+    },
+    {
+      "id": "sessanto-spritz",
+      "title": "Sessanto Spritz",
+      "cats": [
+        "poster"
+      ],
+      "image": "work/Poster-Sessanto-Spritz-Comiqu__Opera.webp",
+      "caption": "Poster for Comiqu’Opera.",
+      "ratio": 0.7467
+    },
+    {
+      "id": "wowl",
+      "title": "Wowl",
+      "cats": [
+        "uiux",
+        "webdesign"
+      ],
+      "video": "work/Web-UI_and_UX-Wowl.mp4",
+      "caption": "UI and UX design.",
+      "ratio": 1.7292
+    },
+    {
+      "id": "ile-de-sable",
+      "title": "L’Île de sable",
+      "cats": [
+        "poster"
+      ],
+      "image": "work/Poster-Ile_de_sable-Latenium.webp",
+      "caption": "Poster for the Laténium.",
+      "ratio": 0.7996
+    },
+    {
+      "id": "omuseum",
+      "title": "ÔMuséum",
+      "cats": [
+        "editorial"
+      ],
+      "image": "work/Editorial_OMuseum_Museum.png",
+      "caption": "Magazine design for the Muséum.",
+      "ratio": 0.7429
+    },
+    {
+      "id": "histoires-d-objets",
+      "title": "Histoires d’objets",
+      "cats": [
+        "exhibition"
+      ],
+      "image": "work/Exhibition-Histoire_d__objets-MRVT.webp",
+      "caption": "Exhibition design for the MRVT.",
+      "ratio": 0.75
+    },
+    {
+      "id": "museum-tinder",
+      "title": "Museum Tinder",
+      "cats": [
+        "development",
+        "uiux"
+      ],
+      "image": "work/Dev-Museum_Tinder-Museum.webp",
+      "caption": "App design and development for the Muséum.",
+      "ratio": 0.7571
+    },
+    {
+      "id": "legende-du-temps",
+      "title": "Légende du temps",
+      "cats": [
+        "poster"
+      ],
+      "image": "work/Poster-Legende_du_temps-Maison_du_concert.webp",
+      "caption": "Poster for the Maison du Concert.",
+      "ratio": 1.5692
+    },
+    {
+      "id": "la-distillerie",
+      "title": "La Distillerie",
+      "cats": [
+        "webdesign",
+        "development"
+      ],
+      "video": "work/Web-Design_and_dev-La_Distillerie.mp4",
+      "caption": "Website, design and development.",
+      "ratio": 1.4014,
+      "imageMobile": "work/Web-Mobile-La_Distillerie.webp"
+    },
+    {
+      "id": "oh-ma-bichelouse",
+      "title": "Oh ma Bichelouse!",
+      "cats": [
+        "motion"
+      ],
+      "video": "work/Motion-Oh%20ma%20Bichelouse-MyNameisFuzzy.mp4",
+      "caption": "Motion design for My Name is Fuzzy.",
+      "ratio": 1.3333
+    },
+    {
+      "id": "affiches-neuchateloises",
+      "title": "Affiches neuchâteloises",
+      "cats": [
+        "editorial"
+      ],
+      "image": "work/Editorial-Affiches_Neuchateloises-Editions_Attinger.webp",
+      "caption": "Book design for Editions Attinger.",
+      "ratio": 0.7467
+    },
+    {
+      "id": "old-lady",
+      "title": "Old Lady",
+      "cats": [
+        "artdirection"
+      ],
+      "image": "work/AD-Old_Lady.png",
+      "caption": "Photographic art direction.",
+      "ratio": 1.0
+    },
+    {
+      "id": "michaud-chanel",
+      "title": "Chanel",
+      "cats": [
+        "editorial"
+      ],
+      "image": "work/Editorial-Michaud-Chanel.webp",
+      "caption": "Editorial design for Michaud.",
+      "ratio": 0.8
+    },
+    {
+      "id": "histoires",
+      "title": "Histoires",
+      "cats": [
+        "poster"
+      ],
+      "image": "work/Poster-Histoires-MRVT.webp",
+      "caption": "Exhibition poster for the MRVT.",
+      "ratio": 0.7741
+    },
+    {
+      "id": "le-parfum",
+      "title": "Le Parfum",
+      "cats": [
+        "editorial"
+      ],
+      "image": "work/Editorial-Le_Parfum.webp",
+      "caption": "Editorial design.",
+      "ratio": 0.7645
+    },
+    {
+      "id": "infineed",
+      "title": "Infineed",
+      "cats": [
+        "webdesign",
+        "development"
+      ],
+      "image": "work/Web-Design_and_dev-Infineed.webp",
+      "caption": "Website, design and development.",
+      "ratio": 0.7997
+    }
+  ]
+}
