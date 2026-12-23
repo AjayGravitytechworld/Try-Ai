@@ -1,0 +1,22 @@
+{
+  "name": "clone-r1",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1",
+    "lenis": "^1.3.32",
+    "lottie-web": "^5.13.0",
+    "ogl": "^1.0.11"
+  },
+  "devDependencies": {
+    "oxlint": "^1.98.0",
+    "vite": "^8.4.5"
+  }
+}
